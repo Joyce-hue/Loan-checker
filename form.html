@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Eligibility Checker</title>
+    <link rel="stylesheet" href="./assignment.css">
+
+</head>
+
+<body>
+    <div class="container1">
+        <div class="header">
+            <h1>Joyce Incorporation</h1>
+        </div>
+        <h2 class="flier">Loan Application Form</h2>
+        <form id="form" class="form">
+
+            <div class="annual">
+                <h4>What is your Annual Income?</h4>
+                <input type="number" id="annualIncome">
+            </div> 
+
+            <div>
+                <h4>Loan Amount?</h4>
+                <input type="number" id="loan">
+                <div id="hide2" class="points">Point: </div>
+            </div>
+
+
+            <div>
+                <h4>Six months credit history?</h4>
+                <select id="creditHistory">
+                    <option value="select">Select</option>
+                    <option value="yes">Yes</option>
+                    <option value="no">No</option>
+                </select>
+                <div id="hide3" class="points">Point: </div>
+            </div>
+
+            <div>
+                <h4>What is your Account Type?</h4>
+                <select id="accountType">
+                    <option value="select">Select</option>
+                    <option value="current">Current</option>
+                    <option value="savings">Savings</option>
+                </select>
+                <div id="hide4" class="points">Point: </div>
+            </div>
+
+            <div>
+                <h4>When was your last loan?</h4>
+                <input type="date" id="lastLoan">
+                <div id="hide5" class="points">Point: </div>
+            </div>
+
+            <div>
+                <h4>When was your last deposit?</h4>
+                <input type="date" id="lastDeposit">
+                <div id="hide6" class="points">Point: </div>
+            </div>
+
+            <div>
+                <h4>Loan repayment period (in months)?</h4>
+                <input type="date" id="repayPeriod">
+                <div id="hide7" class="points">Point: </div>
+            </div>
+            <div class="last">
+                <button type="button" id="btn">Check Eligibility</button>
+                <div id="result">
+                    <h4>Loan Status:</h4>
+                </div>
+            </div>
+        </form>
+
+
+    </div>
+
+
+</body>
+<script src="./assignment.js"></script>
+
+</html>
